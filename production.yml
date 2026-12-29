@@ -1,10 +1,8 @@
-version: "3.8"
-
 services:
   postgres:
     build: ./compose/postgres
     volumes:
-      - postgres_13_data:/var/lib/postgresql/data
+      - postgres_16_data:/var/lib/postgresql/data
       - postgres_backup:/backups
     env_file: .env
     restart: always
@@ -51,7 +49,7 @@ services:
       - nginx-proxy
 
 volumes:
-  postgres_13_data:
+  postgres_16_data:
   postgres_backup:
 
 networks:

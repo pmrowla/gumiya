@@ -1,4 +1,4 @@
-FROM postgres:13.11
+FROM postgres:16.16
 
 # add backup scripts
 ADD backup.sh /usr/local/bin/backup
