@@ -3,11 +3,11 @@
 -r base.txt
 
 
-gunicorn==23.0.0
-psycopg2==2.9.12
+gunicorn==27.0.1
+psycopg2==2.9.13
 Collectfast==2.2.0
-sentry-sdk[django]==2.8.0
+sentry-sdk[django]==2.76.0
 
 # Django
 django-storages[boto3]
-django-anymail[mailgun]==8.5
+django-anymail[mailgun]==15.3

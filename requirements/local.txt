@@ -2,16 +2,16 @@
 
 Werkzeug[watchdog]==3.1.9
 ipdb==0.13.9
-psycopg2==2.9.12
+psycopg2==2.9.13
 
 # Testing
-mypy==0.950
-django-stubs==1.9.0
+mypy==1.10.1
+django-stubs==5.0.0
 pytest==9.2.0
 pytest-sugar==1.1.1
 
 # Lint
-pre-commit==3.0.4
+pre-commit==4.7.0
 
 # Django
 factory-boy==3.3.3
