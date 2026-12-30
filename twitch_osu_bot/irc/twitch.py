@@ -126,6 +126,8 @@ class GumiyaTwitchPlugin(BaseTwitchPlugin):
             )
         except BotOptions.DoesNotExist:
             return
+        if mask is not None and options.ignores_request_from(mask.nick):
+            return
         if options.subs_only:
             self.bot.log.debug("[twitch] subs only mode is on")
             if not tags:

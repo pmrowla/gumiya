@@ -91,6 +91,19 @@ class BotOptions(models.Model):
         default=10.0,
     )
 
+    ignored_request_users = models.TextField(
+        _("ignored request users"), blank=True, default=""
+    )
+
+    def ignores_request_from(self, nick):
+        if not nick or not self.ignored_request_users:
+            return False
+        login = nick.casefold()
+        return any(
+            name.strip().removeprefix("@").casefold() == login
+            for name in self.ignored_request_users.split(",")
+        )
+
     @property
     def allowed_status_list(self):
         return [RankStatus(int(x)) for x in self.beatmap_allowed_status.split(",")]

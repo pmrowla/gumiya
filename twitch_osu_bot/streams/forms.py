@@ -35,10 +35,18 @@ class BotOptionsForm(forms.ModelForm):
         fields = [
             "enabled",
             "subs_only",
+            "ignored_request_users",
             "beatmap_allowed_status",
             "beatmap_min_stars",
             "beatmap_max_stars",
         ]
+        widgets = {"ignored_request_users": forms.Textarea(attrs={"rows": 2})}
+        help_texts = {
+            "ignored_request_users": _(
+                "Ignore map requests from these Twitch usernames, separated by commas. "
+                "Leave blank to allow requests from everyone who meets your other filters."
+            )
+        }
         labels = {
             "beatmap_min_stars": _("Minimum allowed star rating for beatmap requests"),
             "beatmap_max_stars": _("Maximum allowed star rating for beatmap requests"),

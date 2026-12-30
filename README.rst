@@ -43,6 +43,10 @@ Currently working features include:
   * PP info for requests via Tillerino
   * Optional request filtering based on star rating
   * Optional subscribers only mode for map requests
+  * Per-channel list of Twitch users whose map requests should be ignored.
+    In bot settings, enter usernames separated by commas, for example
+    ``nowplaying, @songbot``. Matching ignores case and uses the whole username.
+    Leave the list empty to keep the existing behavior.
 
 * osu! player `!stats` command for Twitch chat
 
